@@ -1,8 +1,18 @@
-age = int(input("How old are you?"))
-if age >= 18:
-    print("You are alowed to drive!!")
-elif age <= 0:
-    print("You are not even born bro")
+operation = input("Give an input to do an operation(+,-,*,/)")
+num1 = int(input("enter the first number: "))
+num2 = int(input("enter the secont number: "))
+
+if operation == "+":
+    result = num1+num2
+    print(f"the answer is {result}")
+elif operation == "-":
+    result = num1-num2
+    print(f"the answer is {result}")
+elif operation == "*":
+    result = num1*num2
+    print(f"the answer is {result}")
+elif operation == "/":
+    result = num1/num2
+    print(f"the answer is {result}")
 else:
-    print("You are not allowed to drive")
-    
+    print("pls enter a proper operation")
